@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CU-AAT Online Score Report</title>
+
+<!-- ฟอนต์ Sarabun -->
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --pink:#c83e85;
+    --purple-strong:#95456A;
+    --text:#222;
+    --grid:rgba(0,0,0,.03);
+    --table-border:#d9d4da;
+    --table-total:#f1eef3;
+  }
+
+  html,body{height:100%;}
+  body{
+    margin:0;
+    font-family:"Sarabun","Tahoma","Segoe UI",system-ui,-apple-system,Arial,"Noto Sans Thai",sans-serif;
+    color:var(--text);
+    background:
+      repeating-linear-gradient(0deg, var(--grid) 0 1px, transparent 1px 16px),
+      repeating-linear-gradient(90deg, var(--grid) 0 1px, transparent 1px 16px);
+  }
+
+  .page{
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 20px 16px 40px;
+  }
+
+  /* Header ชิดขวา */
+  .header-block{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    text-align:right;
+    color:var(--pink);
+  }
+  .title-top{
+    font-size:18px;
+    font-weight:400;
+    margin:0;
+    line-height:1.25;
+  }
+  .subtitle-top{
+    font-size:16px;
+    font-weight:400;
+    margin:2px 0 0 0;
+    line-height:1.25;
+  }
+
+  /* ธงไทย */
+  .flag-row{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:8px;
+  }
+  .flag-th{
+    width:28px;
+    height:18px;
+    border:1px solid #cfcfcf;
+    border-radius:1px;
+    background:linear-gradient(to bottom,
+      #ce1126 0 20%,
+      #ffffff 20% 40%,
+      #241d8c 40% 60%,
+      #ffffff 60% 80%,
+      #ce1126 80% 100%
+    );
+  }
+
+  /* หัวข้อหลัก */
+  .report-title{
+    margin:12px 0 0 0;
+    font-size:28px;
+    font-weight:700;
+    color:var(--purple-strong);
+    text-align:left;
+    line-height:1.1;
+    letter-spacing:.2px;
+  }
+
+  /* ข้อมูลส่วนตัว */
+  .info{
+    margin-top:32px; /* เว้นจากหัวข้อหลัก 32px */
+    font-weight:300;
+  }
+  .field{
+    margin:0 0 16px 0; /* เว้นแต่ละบรรทัด 32px */
+  }
+  .label{
+    color:var(--pink);
+    font-size:16px;
+    margin:0 0 6px 0;
+  }
+  .value{
+    font-size:16px;
+    color:var(--text);
+    margin:0;
+  }
+
+  /* ตารางคะแนน */
+  .score-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:12px;
+    font-size:16px;
+    font-weight:300;
+  }
+  .score-table th,
+  .score-table td{
+    padding:10px 0;
+    border-bottom:1px solid var(--table-border);
+  }
+  .score-table thead th{
+    text-align:left;
+    color:var(--pink);
+    font-weight:400;
+    border-bottom:2px solid var(--table-border);
+  }
+  .score-table th:last-child,
+  .score-table td:last-child{
+    text-align:center; /* จัดคะแนนให้อยู่กลาง */
+  }
+  .score-table tfoot td{
+    background:var(--table-total);
+    font-weight:400;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="header-block">
+      <p class="title-top">CUATC Registration System</p>
+      <p class="subtitle-top">Chulalongkorn University Academic Testing Center</p>
+    </div>
+
+    <div class="flag-row">
+      <div class="flag-th" aria-label="Flag of Thailand"></div>
+    </div>
+
+    <h1 class="report-title">CU-AAT Online Score Report</h1>
+
+    <section class="info">
+      <div class="field">
+        <div class="label">Name</div>
+        <div class="value">Mr. Piyawat Tullayadechapa</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Citizen ID</div>
+        <div class="value">1409903631680</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Application No.</div>
+        <div class="value">6811016406</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Subject Code</div>
+        <div class="value">CU-AAT</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Test Date</div>
+        <div class="value">6 Jul 2025</div>
+      </div>
+
+      <div class="field">
+        <div class="label">Valid thru</div>
+        <div class="value">6 Jul 2027</div>
+      </div>
+
+      <table class="score-table" aria-label="Part/Skill scores">
+        <thead>
+          <tr>
+            <th>Part/Skill</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Math Section (55)</td>
+            <td>560</td>
+          </tr>
+          <tr>
+            <td>Verbal Section (55)</td>
+            <td>580</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>Total (110)</td>
+            <td>1140</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+  </div>
+</body>
+</html>
